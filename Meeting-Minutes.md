@@ -29,3 +29,19 @@ Meeting 6: 5/25/2021
 Scrum Master: Gabriel Hyun
 Agenda: Sprint Closing Discussion
 Notes: Discussed how the sprint went and what to do in the next sprint
+
+Meeting 7: 5/27/2021
+Scrum Master: Archit Bose
+Agenda: Assign final tasks 
+Notes: Decide the key features to finish implementing and broke the project into 3 parts, adding more predictive classes, clustering, and feature importances
+
+Meeting 8: 6/03/2021
+Scrum Master: Archit Bose
+Agenda: Project work day
+Notes: Dedicated work time to help each other and implement key features and get a MVP working with high accuracy
+
+Meeting 9: 6/05/2021
+Scrum Master: Archit Bose
+Agenda: Final Presentation and Discuss future steps
+Notes: Broke down how to divvy up presentation slides and worked on implementing a keras ML model
+
